@@ -1,0 +1,21 @@
+
+[
+    {
+        "id": 1,
+        "title": "Hoc Node.js",
+        "completed": false,
+        "priority": "high"
+    },
+    {
+        "id": 2,
+        "title": "Lam bai tap REST API",
+        "completed": true,
+        "priority": "medium"
+    },
+    {
+        "id": 3,
+        "title": "On tap JavaScript",
+        "completed": false,
+        "priority": "low"
+    }
+]
